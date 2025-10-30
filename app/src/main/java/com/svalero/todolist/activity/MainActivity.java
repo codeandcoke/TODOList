@@ -4,9 +4,6 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
-import android.view.View;
-import android.widget.EditText;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
@@ -67,6 +64,11 @@ public class MainActivity extends AppCompatActivity {
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
         if (item.getItemId() == R.id.register_task_item) {
             Intent intent = new Intent(this, RegisterTaskActivity.class);
+            startActivity(intent);
+
+            return true;
+        } else if (item.getItemId() == R.id.tasks_map_item) {
+            Intent intent = new Intent(this, MapActivity.class);
             startActivity(intent);
 
             return true;
